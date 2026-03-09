@@ -25,6 +25,20 @@
             // and use an interface when you just want to define a capability that many unrelated classes can implement
 
             #endregion
+
+            #region Part01:Question03
+
+            // a) No because abstract classes cannot be instantiated
+            // They are meant to be used only as base classes for other derived classes
+
+            // b) PowerConsumption() is abstract meaning every derived class must implement its own version
+            // Status() is virtual so derived classes can override it but are not required to
+            // Label() is a concrete method because the base class already provides the full implementation and all appliances can use it
+
+            // c) Calling Status() on a Toaster will return --> Standby
+            // This happens because Toaster did not override the virtual Status() method so it uses the base Appliance implementation
+
+            #endregion
         }
     }
 }
