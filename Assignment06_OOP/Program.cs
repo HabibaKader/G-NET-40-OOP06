@@ -13,6 +13,18 @@
             // while encapsulation hides the heating system and wiring inside the machine
 
             #endregion
+
+            #region Part01:Question02
+
+            // 1) Abstract class can have fields and implemented methods while interfaces normally only define method signatures
+            // 2) A class can inherit from only one abstract class but it can implement multiple interfaces
+            // 3) Abstract classes can have constructors interfaces cannot
+            // 4) Abstract classes can include access modifiers for members while interface members are typically public
+
+            // Use an abstract class when classes share common code or state
+            // and use an interface when you just want to define a capability that many unrelated classes can implement
+
+            #endregion
         }
     }
 }
