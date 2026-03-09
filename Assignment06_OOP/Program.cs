@@ -39,6 +39,23 @@
             // This happens because Toaster did not override the virtual Status() method so it uses the base Appliance implementation
 
             #endregion
+
+            #region Part01:Question04
+
+            // a) A partial class allows a class definition to be split across multiple files
+            // Developers use it to organize large classes separate features (like logging) or allow generated code and manual code to coexist
+
+            // b) A partial method is a method whose declaration and implementation can exist in different parts of a partial class
+            // If the implementation is deleted the code still compiles because the compiler removes the method call automatically
+
+            // c) An extension method allows adding new methods to an existing type without modifying its source code
+            // Rules: it must be inside a static class the method itself must be static and the first parameter must use the "this" keyword to specify the type being extended
+
+            // d) Log: result = 20
+            // $20.00
+            // The Add method calculates 20 and logs it using the partial method then ToCurrency() formats the double value as a currency string
+
+            #endregion
         }
     }
 }
